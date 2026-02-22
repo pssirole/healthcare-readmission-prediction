@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+
+# Large files we don't need to push
+raw/diabetic_data.csv
+models/*.pkl   # optional: keep model if < 5MB, otherwise remove this line
+
+# Logs
+*.log

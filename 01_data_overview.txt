@@ -1,0 +1,92 @@
+       encounter_id   patient_nbr  admission_type_id  \
+count  1.017660e+05  1.017660e+05      101766.000000   
+mean   1.652016e+08  5.433040e+07           2.024006   
+std    1.026403e+08  3.869636e+07           1.445403   
+min    1.252200e+04  1.350000e+02           1.000000   
+25%    8.496119e+07  2.341322e+07           1.000000   
+50%    1.523890e+08  4.550514e+07           1.000000   
+75%    2.302709e+08  8.754595e+07           3.000000   
+max    4.438672e+08  1.895026e+08           8.000000   
+
+       discharge_disposition_id  admission_source_id  time_in_hospital  \
+count             101766.000000        101766.000000     101766.000000   
+mean                   3.715642             5.754437          4.395987   
+std                    5.280166             4.064081          2.985108   
+min                    1.000000             1.000000          1.000000   
+25%                    1.000000             1.000000          2.000000   
+50%                    1.000000             7.000000          4.000000   
+75%                    4.000000             7.000000          6.000000   
+max                   28.000000            25.000000         14.000000   
+
+       num_lab_procedures  num_procedures  num_medications  number_outpatient  \
+count       101766.000000   101766.000000    101766.000000      101766.000000   
+mean            43.095641        1.339730        16.021844           0.369357   
+std             19.674362        1.705807         8.127566           1.267265   
+min              1.000000        0.000000         1.000000           0.000000   
+25%             31.000000        0.000000        10.000000           0.000000   
+50%             44.000000        1.000000        15.000000           0.000000   
+75%             57.000000        2.000000        20.000000           0.000000   
+max            132.000000        6.000000        81.000000          42.000000   
+
+       number_emergency  number_inpatient  number_diagnoses  
+count     101766.000000     101766.000000     101766.000000  
+mean           0.197836          0.635566          7.422607  
+std            0.930472          1.262863          1.933600  
+min            0.000000          0.000000          1.000000  
+25%            0.000000          0.000000          6.000000  
+50%            0.000000          0.000000          8.000000  
+75%            0.000000          1.000000          9.000000  
+max           76.000000         21.000000         16.000000  
+
+Missing %:
+weight                      96.86
+max_glu_serum               94.75
+A1Cresult                   83.28
+medical_specialty           49.08
+payer_code                  39.56
+race                         2.23
+diag_3                       1.40
+diag_2                       0.35
+diag_1                       0.02
+encounter_id                 0.00
+troglitazone                 0.00
+tolbutamide                  0.00
+pioglitazone                 0.00
+rosiglitazone                0.00
+acarbose                     0.00
+miglitol                     0.00
+citoglipton                  0.00
+tolazamide                   0.00
+examide                      0.00
+glipizide                    0.00
+insulin                      0.00
+glyburide-metformin          0.00
+glipizide-metformin          0.00
+glimepiride-pioglitazone     0.00
+metformin-rosiglitazone      0.00
+metformin-pioglitazone       0.00
+change                       0.00
+diabetesMed                  0.00
+glyburide                    0.00
+repaglinide                  0.00
+acetohexamide                0.00
+glimepiride                  0.00
+gender                       0.00
+age                          0.00
+admission_type_id            0.00
+discharge_disposition_id     0.00
+admission_source_id          0.00
+time_in_hospital             0.00
+num_lab_procedures           0.00
+num_procedures               0.00
+num_medications              0.00
+number_outpatient            0.00
+number_emergency             0.00
+number_inpatient             0.00
+number_diagnoses             0.00
+metformin                    0.00
+patient_nbr                  0.00
+nateglinide                  0.00
+chlorpropamide               0.00
+readmitted                   0.00
+dtype: float64
